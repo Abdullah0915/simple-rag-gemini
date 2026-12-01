@@ -1,0 +1,8 @@
+# one url per line
+https://en.wikipedia.org/wiki/Water_resources
+https://en.wikipedia.org/wiki/Groundwater_recharge
+https://en.wikipedia.org/wiki/Qanat
+https://en.wikipedia.org/wiki/Drip_irrigation
+https://en.wikipedia.org/wiki/Integrated_water_resources_management
+https://en.wikipedia.org/wiki/Hydrological_model
+https://en.wikipedia.org/wiki/Flood_control
